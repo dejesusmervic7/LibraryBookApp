@@ -1,0 +1,13 @@
+.dart_tool/
+.dart-appdata/
+.dart-localappdata/
+.dart-userprofile/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+coverage/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+android/.gradle/
+*.iml
